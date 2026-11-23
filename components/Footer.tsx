@@ -14,7 +14,7 @@ export function Footer() {
           <div className="flex flex-col gap-1">
             <Image
               src="../branding/wordmark.svg"
-              alt="Limelight Creatives"
+              alt="Lumenite Creatives"
               height={64}
               width={256}
             />
@@ -22,21 +22,21 @@ export function Footer() {
 
           <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm font-body font-bold">
             <Link
-              href="https://limelightcreatives.org/code-of-conduct"
+              href="https://lumenitecreatives.org/code-of-conduct"
               className="transition-opacity hover:opacity-50"
             >
               CODE OF CONDUCT
             </Link>
 
             <Link
-              href="https://limelightcreatives.org/privacy"
+              href="https://lumenitecreatives.org/privacy"
               className="transition-opacity hover:opacity-50"
             >
               PRIVACY
             </Link>
 
             <Link
-              href="https://limelightcreatives.org/safeguarding-policy"
+              href="https://lumenitecreatives.org/safeguarding-policy"
               className="transition-opacity hover:opacity-50"
             >
               SAFEGUARDING POLICY
@@ -44,7 +44,7 @@ export function Footer() {
           </div>
 
           <p className="text-sm font-body font-bold">
-            made with <span aria-label="love">♥</span> by LIMELIGHT CREATIVES
+            made with <span aria-label="love">♥</span> by LUMENITE CREATIVES
           </p>
         </div>
       </div>

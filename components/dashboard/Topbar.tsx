@@ -39,7 +39,7 @@ export function Topbar({ label = "Dashboard", user, onLogout }: TopbarProps) {
       <Link href="/">
         <Image
           src="/branding/logo.svg"
-          alt="Limelight Creatives"
+          alt="Lumenite Creatives"
           width={52}
           height={52}
           priority

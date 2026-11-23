@@ -47,7 +47,7 @@ const body = localFont({
 
 
 export const metadata: Metadata = {
-  title: "Dashboard - Limelight Creatives",
+  title: "Dashboard - Lumenite Creatives",
 };
 
 export default async function RootLayout({ children }: LayoutProps<"/">) {

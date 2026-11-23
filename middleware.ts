@@ -1,8 +1,8 @@
 import { NextRequest, NextResponse } from "next/server";
 
-const AUTH_API = "https://auth.limelightcreatives.org/api";
-const AUTH_LOGIN_URL = "https://auth.limelightcreatives.org/login";
-const DASHBOARD_ORIGIN = "https://dashboard.limelightcreatives.org";
+const AUTH_API = "https://auth.lumenitecreatives.org/api";
+const AUTH_LOGIN_URL = "https://auth.lumenitecreatives.org/login";
+const DASHBOARD_ORIGIN = "https://dashboard.lumenitecreatives.org";
 
 // Server-to-server endpoints that have no user session. Each one must
 // authenticate itself (the Fillout webhook checks a shared secret).
@@ -28,7 +28,7 @@ async function fetchSession(token: string): Promise<PermissionResponse> {
     return {
       authenticated: true,
       id: "0",
-      email: "supercooldeveloper@limelightcreatives.org",
+      email: "supercooldeveloper@lumenitecreatives.org",
       name: "Development User",
       role: process.env.DEV_ROLE,
       needsProfile: false,
@@ -81,7 +81,7 @@ export async function middleware(req: NextRequest) {
     ? {
         authenticated: true,
         id: "0",
-        email: "supercooldeveloper@limelightcreatives.org",
+        email: "supercooldeveloper@lumenitecreatives.org",
         name: "Development User",
         role: process.env.DEV_ROLE,
         needsProfile: false,

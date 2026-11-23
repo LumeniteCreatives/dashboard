@@ -9,7 +9,7 @@ export type Session = {
   needsProfile: boolean;
 };
 
-const AUTH_API = "https://auth.limelightcreatives.org/api";
+const AUTH_API = "https://auth.lumenitecreatives.org/api";
 
 // NextAuth drops the __Secure- prefix when not served over HTTPS (local dev).
 const SESSION_COOKIE_NAME =
